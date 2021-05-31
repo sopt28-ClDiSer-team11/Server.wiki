@@ -1,6 +1,10 @@
 ## 📍URL : [http://3.35.48.11:5000/api/](http://3.35.48.11:5000/api/)main/banner
 
-[Request](https://www.notion.so/beba7cb338294c4a81d5ff17bf9e3b0c)
+### Request
+| 메소드 |  경로   |   설명    |
+| :----: | :-----: | :-------: |
+|  GET   | /banner | 배너 조회 |
+
 
 ### Response Body
 
