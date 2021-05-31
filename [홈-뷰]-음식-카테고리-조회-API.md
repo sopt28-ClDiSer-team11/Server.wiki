@@ -1,4 +1,4 @@
-## 📍URL : [http://3.35.48.11:5000/api/main/banner](http://3.35.48.11:5000/api/main/category)
+## 📍URL : [http://3.35.48.11:5000/api/main/category](http://3.35.48.11:5000/api/main/category)
 
 ### Request
 | 메소드 |  경로   |   설명    |
