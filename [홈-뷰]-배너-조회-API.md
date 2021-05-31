@@ -11,7 +11,7 @@
 ```json
 // Body
 [
-	"image": String
+    "image": String
 ]
 ```
 
@@ -25,9 +25,9 @@
     "success": true,
     "message": "배너 조회 성공.",
     "data": [
-				"image": "asdq123.jpg",
-				"image": "asdqwdqw123.jpg" 	
-		]
+		"image": "asdq123.jpg",
+		"image": "asdqwdqw123.jpg" 	
+	]
 }
 ```
 
