@@ -3,7 +3,7 @@
 ### Request
 | 메소드 |  경로   |   설명    |
 | :----: | :-----: | :-------: |
-|  GET   | /category | 카테고리 조회 |
+|  GET   | /category | 음식 카테고리 조회 |
 
 
 ### Response Body
@@ -26,7 +26,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "배너 조회 성공.",
+    "message": "음식 카테고리 조회 성공.",
     "data": [
 		{
 			"image": "asdq123.jpg",
