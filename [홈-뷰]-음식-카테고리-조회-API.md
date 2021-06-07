@@ -3,7 +3,7 @@
 ### Request
 | 메소드 |  경로   |   설명    |
 | :----: | :-----: | :-------: |
-|  GET   | /category | 음식 카테고리 조회 |
+|  GET   | /main/category | 음식 카테고리 조회 |
 
 
 ### Response Body
