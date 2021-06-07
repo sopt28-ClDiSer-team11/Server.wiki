@@ -1,15 +1,18 @@
 ## 📍URL : [http://3.35.48.11:5000/api/detail/:storeIdx](http://3.35.48.11:5000/api/detail/:storeIdx)
 
-### Request
-| 메소드 |  경로   |   설명    |
-| :----: | :-----: | :-------: |
-|  GET   | /detail/:storeIdx | 배너 조회 |
-
+```
 :storeIdx   
 1  = 라라레스토랑  
 2 = 여우골초밥  
 
 ex) 여우골초밥 데이터를 가져오고 싶은 경우 ~/detail/2 로 요청하면 됩니다!
+```
+
+### Request
+| 메소드 |  경로   |   설명    |
+| :----: | :-----: | :-------: |
+|  GET   | /detail/:storeIdx | 배너 조회 |
+
 
 ### Response Body
 
