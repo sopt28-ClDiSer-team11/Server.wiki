@@ -11,7 +11,7 @@ ex) 여우골초밥 데이터를 가져오고 싶은 경우 ~/detail/2 로 요�
 ### Request
 | 메소드 |  경로   |   설명    |
 | :----: | :-----: | :-------: |
-|  GET   | /detail/:storeIdx | 배너 조회 |
+|  GET   | /detail/:storeIdx | 가게 상세보기 조회 |
 
 
 ### Response Body
