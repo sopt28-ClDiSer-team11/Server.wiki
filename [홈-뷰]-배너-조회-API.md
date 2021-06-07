@@ -3,7 +3,7 @@
 ### Request
 | 메소드 |  경로   |   설명    |
 | :----: | :-----: | :-------: |
-|  GET   | /banner | 배너 조회 |
+|  GET   | /main/banner | 배너 조회 |
 
 
 ### Response Body
