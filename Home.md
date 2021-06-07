@@ -1,4 +1,4 @@
-## 📍 Base URL : http://3.35.48.11:5000
+## 📍 Base URL : http://3.35.48.11:5000/api
 
 ## API
 | API |  작성자   |
