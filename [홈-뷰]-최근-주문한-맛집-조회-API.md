@@ -3,7 +3,7 @@
 ### Request
 | 메소드 |  경로   |   설명    |
 | :----: | :-----: | :-------: |
-|  GET   | /lastOrder | 최근 주문한 맛집 조회 |
+|  GET   | /main/lastOrder | 최근 주문한 맛집 조회 |
 
 
 ### Response Body
